@@ -1,0 +1,24 @@
+server:
+  port: ${SERVER_PORT}
+
+spring:
+  application:
+    name: fakeshop-config-service
+  profiles:
+    active: native
+  security:
+    user:
+      name: ${CONFIG_USERNAME}
+      password: ${CONFIG_PASSWORD}
+
+encrypt:
+  key: test
+
+management:
+  endpoints:
+    jmx:
+      exposure:
+        include: "health, info"
+    web:
+      exposure:
+        include: "*"

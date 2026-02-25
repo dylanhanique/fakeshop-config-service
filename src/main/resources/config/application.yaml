@@ -1,0 +1,13 @@
+spring:
+  devtools:
+    restart:
+      enabled: true
+
+management:
+  endpoints:
+    jmx:
+      exposure:
+        include: "health, info"
+    web:
+      exposure:
+        include: "*"

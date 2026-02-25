@@ -1,0 +1,25 @@
+server:
+  port: 8082
+
+eureka:
+  instance:
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+spring:
+  sql:
+    init:
+      mode: always
+  jpa:
+    defer-datasource-initialization: true
+    show-sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create-drop
+  datasource:
+    url: jdbc:postgresql://localhost:5432/order_db
+    driverClassName: org.postgresql.Driver
+    username: postgres
+    password: '{cipher}3c1b139c974df2224d35f9f003201fe37fabbe1a8166d452d6c77d45cfd32b85'
